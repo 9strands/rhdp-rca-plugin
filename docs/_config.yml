@@ -1,0 +1,19 @@
+title: RHDP RCA Plugin
+description: Claude Code plugin for AI-assisted root-cause analysis of infrastructure failures
+version: 1.0.0
+markdown: kramdown
+
+author:
+  name: Red Hat ACE Team
+  email: ace-octo-dist@redhat.com
+
+repository: redhat-et/rhdp-rca-plugin
+github:
+  repository_url: https://github.com/redhat-et/rhdp-rca-plugin
+
+plugins:
+  - jekyll-seo-tag
+
+include:
+  - README.md
+  - CONTRIBUTING.md
